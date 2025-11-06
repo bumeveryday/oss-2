@@ -1,0 +1,81 @@
+{
+  "music": [
+    {
+      "id": "1",
+      "title": "Main Theme",
+      "album": "Octopath Traveler 2",
+      "mood": "Epic",
+      "artist": "Yasunori Nishiki"
+    },
+    {
+      "id": "3",
+      "title": " Your Story, to the Future",
+      "album": "Octopath Traveler 2",
+      "mood": "Sad",
+      "artist": "Yasunori Nishiki"
+    },
+    {
+      "id": "4",
+      "title": "Key to Victory",
+      "album": "Octopath Traveler 2",
+      "mood": "Urgent",
+      "artist": "Yasunori Nishiki"
+    },
+    {
+      "id": "5",
+      "title": "Northreach",
+      "album": "Octopath Traveler 2",
+      "mood": "Peaceful",
+      "artist": "Yasunori Nishiki"
+    },
+    {
+      "id": "6",
+      "title": "Conflagration",
+      "album": "Octopath Traveler 2",
+      "mood": "Desperate",
+      "artist": "Yasunori Nishiki"
+    },
+    {
+      "id": "7",
+      "title": "Catastrophe",
+      "album": "Octopath Traveler 2",
+      "mood": "Apocalyptic",
+      "artist": "Yasunori Nishiki"
+    },
+    {
+      "id": "8",
+      "title": "Whispers of the Night",
+      "album": "Octopath Traveler 2",
+      "mood": "Calm",
+      "artist": "Yasunori Nishiki"
+    },
+    {
+      "id": "9",
+      "title": "Your Story, to the Future",
+      "album": "Octopath Traveler 2",
+      "mood": "Touching",
+      "artist": "Yasunori Nishiki"
+    },
+    {
+      "id": "10",
+      "title": "Agnea's Theme",
+      "album": "Octopath Traveler 2",
+      "mood": "Hopeful",
+      "artist": "Yasunori Nishiki"
+    },
+    {
+      "id": "11",
+      "title": "Temenos's Theme",
+      "album": "Octopath Traveler 2",
+      "mood": "Mysterious",
+      "artist": "Yasunori Nishiki"
+    },
+    {
+      "title": "ㅁㅁ",
+      "album": "ㄴㄴ",
+      "mood": "ㅇㅇ",
+      "artist": "ㄹㄹ555",
+      "id": "9881"
+    }
+  ]
+}
